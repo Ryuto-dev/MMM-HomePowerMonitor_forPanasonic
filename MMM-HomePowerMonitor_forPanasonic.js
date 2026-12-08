@@ -16,7 +16,7 @@ Module.register("MMM-HomePowerMonitor_forPanasonic", {
 	// ------------------------------------------------------------------
 	defaults: {
 		// --- Connection (required) ---
-		ipAddress: "", // e.g. "192.168.1.105"
+		ipAddress: "", // e.g. "192.168.1.100"
 		deviceId: "", // e.g. "17120385X"
 		username: "", // required: HTTP Basic auth user of the device (e.g. "user")
 		password: "", // required: HTTP Basic auth password of the device

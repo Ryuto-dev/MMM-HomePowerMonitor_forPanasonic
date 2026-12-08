@@ -68,6 +68,16 @@ cd MMM-HomePowerMonitor_forPanasonic
 npm install   # optional — there are currently no runtime dependencies
 ```
 
+## Update
+
+```bash
+cd ~/MagicMirror/modules/MMM-HomePowerMonitor_forPanasonic
+git pull
+npm install   # only needed if dependencies were added
+```
+
+Then restart MagicMirror² (or reload the mirror page) to pick up the new version.
+
 ## Configuration
 
 Add the module to the `modules` array in your `config/config.js`:
@@ -78,7 +88,7 @@ Add the module to the `modules` array in your `config/config.js`:
 	position: "top_right", // see "Positioning notes" below
 	header: "電気の流れ",
 	config: {
-		ipAddress: "192.168.1.105", // required: the device's IP address on your LAN
+		ipAddress: "192.168.1.100", // required: the device's IP address on your LAN
 		deviceId: "17120385X",      // required: the device ID / serial printed on the label
 		username: "user",           // required: HTTP Basic auth user of the device
 		password: "12345678",       // required: HTTP Basic auth password of the device
@@ -136,7 +146,7 @@ Add the module to the `modules` array in your `config/config.js`:
   You can verify them from the Raspberry Pi with `curl`:
 
   ```bash
-  curl -v --max-time 5 "http://192.168.1.105/getinfo.cgi?17120385X&0&0000&0000&IG0&ISI&IBI" -u "user:12345678"
+  curl -v --max-time 5 "http://192.168.1.100/getinfo.cgi?17120385X&0&0000&0000&IG0&ISI&IBI" -u "user:12345678"
   ```
 
   A `200 OK` with a body like `{20260830110304&256&17120385X&400.0&0.0&996.1}` means the credentials are correct.
@@ -203,7 +213,7 @@ showrooms: everything is sized to be read **from across the room**, not from arm
 	module: "MMM-HomePowerMonitor_forPanasonic",
 	position: "fullscreen_below",
 	config: {
-		ipAddress: "192.168.1.105",
+		ipAddress: "192.168.1.100",
 		deviceId: "17120385X",
 		username: "user",
 		password: "your-device-password"
@@ -308,4 +318,4 @@ node demo/measure.mjs  # dumps the measured row heights, graph sizes and font si
 
 ## License
 
-MIT © Ryuto-dev
+[MIT](LICENSE) © Ryuto-dev
