@@ -21,8 +21,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Ryuto-dev/MMM-HomePowerMonitor_forPanasonic.git"
+    "url": "git+https://github.com/Ryuto-dev/MMM-HomePowerMonitor_forPanasonic.git"
   },
+  "bugs": {
+    "url": "https://github.com/Ryuto-dev/MMM-HomePowerMonitor_forPanasonic/issues"
+  },
+  "homepage": "https://github.com/Ryuto-dev/MMM-HomePowerMonitor_forPanasonic#readme",
   "engines": {
     "node": ">=18"
   }
