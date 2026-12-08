@@ -76,7 +76,8 @@ git pull
 npm install   # only needed if dependencies were added
 ```
 
-Then restart MagicMirror² (or reload the mirror page) to pick up the new version.
+Then **restart MagicMirror²** to pick up the new version. Reloading the mirror page alone is not
+enough: it keeps the old `node_helper.js` running, so backend changes only take effect after a restart.
 
 ## Configuration
 
